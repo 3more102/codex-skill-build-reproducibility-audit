@@ -1,0 +1,74 @@
+{
+  "baseline": {
+    "entries": {
+      "bundle": {
+        "mode": "0755",
+        "type": "directory"
+      },
+      "bundle/alpha.txt": {
+        "mode": "0644",
+        "sha256": "3a59b6aecbd7e2b40b885157d0ba6f18b596139d586124d11420df86a6a83f51",
+        "size": 20,
+        "type": "file"
+      },
+      "bundle/beta.bin": {
+        "mode": "0644",
+        "sha256": "7a4aad043eb4f71e0e8dae63b8e2d62e0f8566f413d904b62e619f25227ade1d",
+        "size": 13,
+        "type": "file"
+      },
+      "empty": {
+        "mode": "0755",
+        "type": "directory"
+      }
+    },
+    "entry_count": 4,
+    "manifest_sha256": "d60c69ec0abc8e8eac31265d33e3bc8fe3156dbef38cacb821fbe61e50c5728f",
+    "regular_files": 2,
+    "total_bytes": 33
+  },
+  "candidate": {
+    "entries": {
+      "bundle": {
+        "mode": "0755",
+        "type": "directory"
+      },
+      "bundle/alpha.txt": {
+        "mode": "0644",
+        "sha256": "d12b0187eba0f4536241ee2f4017d08c199f986f5992d92db0835c762aa0321e",
+        "size": 20,
+        "type": "file"
+      },
+      "empty": {
+        "mode": "0755",
+        "type": "directory"
+      },
+      "extra.txt": {
+        "mode": "0644",
+        "sha256": "1e60875406a8ce8f82b70d833246bfccc6b9cd03d8bb7e0166b0815e5a7e4bb0",
+        "size": 23,
+        "type": "file"
+      }
+    },
+    "entry_count": 4,
+    "manifest_sha256": "14f574307a20419e1ea5495c8df85bce206c20e2b5c870e9d5685d89438b3c28",
+    "regular_files": 2,
+    "total_bytes": 43
+  },
+  "changed": [
+    {
+      "fields": [
+        "sha256"
+      ],
+      "path": "bundle/alpha.txt"
+    }
+  ],
+  "extra": [
+    "extra.txt"
+  ],
+  "limitation": "Observed file bytes, modes and directory entries only; not authenticated source provenance or an atomic snapshot.",
+  "missing": [
+    "bundle/beta.bin"
+  ],
+  "status": "DIFFERENT"
+}

@@ -1,0 +1,29 @@
+test_ancestor_symlink_rejected (test_cli.TestCLI.test_ancestor_symlink_rejected) ... ok
+test_byte_limit (test_cli.TestCLI.test_byte_limit) ... ok
+test_content_change_same_size (test_cli.TestCLI.test_content_change_same_size) ... ok
+test_depth_limit (test_cli.TestCLI.test_depth_limit) ... ok
+test_directory_mode (test_cli.TestCLI.test_directory_mode) ... ok
+test_empty_directory_detected (test_cli.TestCLI.test_empty_directory_detected) ... ok
+test_entry_limit (test_cli.TestCLI.test_entry_limit) ... ok
+test_fifo_rejected (test_cli.TestCLI.test_fifo_rejected) ... ok
+test_identical_and_digest_independent (test_cli.TestCLI.test_identical_and_digest_independent) ... ok
+test_limits_validate (test_cli.TestCLI.test_limits_validate) ... ok
+test_missing_and_extra (test_cli.TestCLI.test_missing_and_extra) ... ok
+test_missing_root (test_cli.TestCLI.test_missing_root) ... ok
+test_mode_change (test_cli.TestCLI.test_mode_change) ... ok
+test_nested_root (test_cli.TestCLI.test_nested_root) ... ok
+test_newline_name (test_cli.TestCLI.test_newline_name) ... ok
+test_no_regular_artifacts (test_cli.TestCLI.test_no_regular_artifacts) ... ok
+test_no_write_to_inputs (test_cli.TestCLI.test_no_write_to_inputs) ... ok
+test_root_symlink_rejected (test_cli.TestCLI.test_root_symlink_rejected) ... ok
+test_same_root (test_cli.TestCLI.test_same_root) ... ok
+test_size_change (test_cli.TestCLI.test_size_change) ... ok
+test_symlink_entry_rejected (test_cli.TestCLI.test_symlink_entry_rejected) ... ok
+test_timestamp_ignored (test_cli.TestCLI.test_timestamp_ignored) ... ok
+test_type_change (test_cli.TestCLI.test_type_change) ... ok
+test_zero_bytes_not_empty_tree (test_cli.TestCLI.test_zero_bytes_not_empty_tree) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.512s
+
+OK
